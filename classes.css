@@ -3,7 +3,7 @@
   color: var(--primary-color);
 } 
 .main-bg {
-  background: url(./img/main-bg.svg.svg);
+  background: url(./main-bg.svg.svg);
   background-size: cover;
   background-position: center center;
   color: var(--white-color);
